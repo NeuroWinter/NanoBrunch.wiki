@@ -6,7 +6,7 @@ I'm using the [32Bit Version Here](https://cygwin.com/setup-x86.exe) because a l
 Select "Install From Internet" on the first dialog, next root directory should be _"C:\cygwin"_, next local package directory shouldn't matter but mine is _"C:\Users\Username\Downloads"_, next just use "Direct Connection" and then select the first download mirror. After that you'll be prompted to select some packages to install into cygwin.
 
 This is my current Cygwin package setup:
-![cygwin setup](http://compression.club/VariousFractal/Boojum/cygwin-setup-for-nanobrunch.png)
+![cygwin setup](https://i.imgur.com/yqGwqia.png)
 
 # Compile NanoBrunch
 After you download NanoBrunch with either git (You need to also install that yourself that on Cygwin setup)
